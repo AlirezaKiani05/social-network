@@ -1,0 +1,15 @@
+.vscode/
+__pycache__/
+env/
+*.py[cod]
+*$py.class
+*.so
+.Python
+local_*.py
+media/
+# static/*
+# logs/*
+# .env
+.idea/
+# */migrations
+.DS_Store
