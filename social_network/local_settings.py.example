@@ -1,6 +1,11 @@
+ALLOWED_HOSTS = ['*']
 DEBUG = True
-ALLOWED_HOSTS = []
-DB_NAME=''
-DB_HOST=''
-DB_USER=''
-DB_PASS=''
+IS_DEVEL = True
+
+DB_NAME = 'social_network'
+DB_HOST = 'db'                     
+DB_PORT = 3306                     
+DB_USER = 'social_network_user'
+DB_PASS = 'social_network_pass'
+
+BASE_URL = "http://localhost:8080/"
